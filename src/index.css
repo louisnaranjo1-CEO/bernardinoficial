@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom Scrollbar styled matching our agricultural theme with a Caterpillar gold accent */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a; /* Nice dark blue background */
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #FFCC00 0%, #004B23 100%);
+  border-radius: 5px;
+  border: 2px solid #0f172a;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FFCC00;
+}
+
+/* Background gradient blend for an organic field feeling */
+.nature-gradient-bg {
+  background: linear-gradient(135deg, #022c22 40%, #082f49 70%, #0f172a 100%);
+}
+
+.nature-gradient-green {
+  background: linear-gradient(135deg, #064e3b 0%, #022c22 100%);
+}
+
+.nature-gradient-blue {
+  background: linear-gradient(135deg, #0c4a6e 0%, #082f49 100%);
+}
+
+.nature-gradient-card {
+  background: linear-gradient(145deg, rgba(6, 78, 59, 0.4) 0%, rgba(12, 74, 110, 0.3) 100%);
+}
+
+/* Extra utility styles for agricultural line texture on background cards */
+.agri-soil-grain {
+  background-image: radial-gradient(rgba(255, 204, 0, 0.15) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.agri-metal-brushed {
+  background: linear-gradient(45deg, rgba(255,255,255,0.03) 25%, transparent 25%, transparent 50%, rgba(255,255,255,0.03) 50%, rgba(255,255,255,0.03) 75%, transparent 75%, transparent);
+  background-size: 10px 10px;
+}
+
+/* Caterpillar yellow custom focus ring or highlight effects */
+.caterpillar-border-glow {
+  box-shadow: 0 0 15px rgba(255, 204, 0, 0.35);
+  border-color: #FFCC00;
+}

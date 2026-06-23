@@ -1,0 +1,6 @@
+{
+  "name": "Bernardin Venezuela",
+  "description": "Potencia y tradición para hacer rendir la tierra venezolana. Maquinaria agrícola y soporte técnico garantizado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
